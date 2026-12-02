@@ -282,3 +282,8 @@ body.modal-fallback::before{content:"";position:fixed;inset:0;background:#291c18
 body.modal-fallback dialog#modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);margin:0;z-index:101}
 
 .detail-layout > div > .callout{background:#EAEAEA}
+
+/* Stop vertical boundary effects while keeping normal scrolling available. */
+@media screen and (max-width: 900px), screen and (display-mode: standalone) {
+  html, body, dialog { overscroll-behavior-y: none; }
+}
