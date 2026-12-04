@@ -1,5 +1,5 @@
 const SCOPE = self.registration.scope;
-const CACHE='still-shell-v70';
+const CACHE='still-shell-v71';
 const FILES=['./','./index.html','./guide-catalog.json','./style.css?palette=48','./app.js?layout=41','./icon.svg?brand=2','./apple-touch-icon.png','./icon-192.png?brand=2','./icon-512.png?brand=2','./manifest.webmanifest?icons=3'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES.map(file=>new Request(file,{cache:'reload'}))))));
 self.addEventListener('message',event=>{if(event.data?.type==='SKIP_WAITING')self.skipWaiting();});
