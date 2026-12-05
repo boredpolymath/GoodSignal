@@ -38,7 +38,7 @@ jobs:
       - name: Prepare app files
         run: |
           mkdir -p site-build
-          cp app.js apple-touch-icon.png guide-catalog.json icon-192.png icon-512.png icon.svg index.html manifest.webmanifest style.css sw.js site-build/
+          cp app.js analytics.js analytics.css apple-touch-icon.png guide-catalog.json icon-192.png icon-512.png icon.svg index.html manifest.webmanifest style.css sw.js site-build/
 
       - name: Name this build artifact
         id: artifact-name

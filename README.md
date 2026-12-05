@@ -14,7 +14,7 @@ Good Signal is a local-first guide to reviewing privacy settings across a connec
 - **Keep track of your review.** Record choices, notes, and questions to check later.
 - **Pick up where you left off.** Your progress stays in your browser, including offline after preparing the app.
 - **Notice what changed.** Review updates when a guide is revised.
-- **Keep your notes on your device.** Good Signal has no account, ads, analytics, or cloud sync. Your device list, checklist progress, and notes are not sent to Good Signal.
+- **Keep your notes on your device.** Good Signal has no account, ads, or cloud sync. Optional app-open analytics can be turned on in Analytics preferences. Your device list, checklist progress, and notes are not sent to Good Signal.
 
 ## A straightforward review flow
 
