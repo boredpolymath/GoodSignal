@@ -56,7 +56,7 @@ Working checklist for taking the current PWA prototype to an SRS-aligned release
 
 ## 5. Privacy, security, and content accuracy
 
-- [x] Verify device inventory, notes, and progress are never sent to application servers or analytics. Static review found only same-origin requests for the app shell and guide catalog; no analytics, telemetry, or data-upload code is present.
+- [x] Verify device inventory, notes, and progress are never sent to application servers or analytics. The optional analytics frame only receives the public app identity after the user allows analytics.
 - [x] Verify the app does not request microphone, camera, location, Bluetooth, or local-network permissions. Static review found no permission-request APIs; the app uses browser storage, service workers, connectivity state, and downloads only.
 - [ ] Review CSP and other security headers on the published site. The published document’s CSP and `no-referrer` policy were reviewed. The owner-private site returns 401 to unauthenticated header inspection, so response headers such as `Permissions-Policy`, `X-Content-Type-Options`, and frame protections remain unverified.
 - [x] Confirm user-entered notes and imported data render as text and cannot execute as code. Notes and device fields are HTML-escaped; imported guide-update counts are now escaped too. Import validation restricts record structure and status values.

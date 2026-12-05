@@ -1,7 +1,7 @@
 const scope = self.registration.scope;
 const prefix = 'good-signal:' + scope + ':';
-const cacheName = prefix + 'shell-v73';
-const files = ['./', './index.html', './guide-catalog.json', './style.css?palette=48',
+const cacheName = prefix + 'shell-v74';
+const files = ['./', './index.html', './analytics.js', './analytics.css', './guide-catalog.json', './style.css?palette=48',
   './app.js?layout=43', './icon.svg?brand=2', './apple-touch-icon.png',
   './icon-192.png?brand=2', './icon-512.png?brand=2', './manifest.webmanifest?icons=3']
   .map(file => new URL(file, scope).href);
